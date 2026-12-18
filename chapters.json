@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Population-based search",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Searching for programs, predictors and networks",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Evolutionary search as an experimental model",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Models of what genetic search does",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Designing a genetic search",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Open questions about evolutionary search",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "Appendix A. A route through the literature",
+    "file": "docs/app-a.md"
+  },
+  {
+    "title": "Appendix B. Finding research and implementations",
+    "file": "docs/app-b.md"
+  },
+  {
+    "title": "Sources and edition",
+    "file": "docs/references.md"
+  }
+]
